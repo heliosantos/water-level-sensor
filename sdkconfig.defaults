@@ -1,0 +1,81 @@
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+
+# Console over USB: GPIO23/24 (UART0) are probe inputs on this board.
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+# USB serial does not work across light sleep, so stay awake while a USB host is
+# connected. Measure sleep current from the battery, with no computer attached.
+CONFIG_USJ_NO_AUTO_LS_ON_CONNECTION=y
+
+# BLE for commissioning
+CONFIG_BT_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLE_CONN_REATTEMPT=n
+
+# Thread only
+CONFIG_ENABLE_WIFI_STATION=n
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=n
+CONFIG_ENABLE_WIFI_AP=n
+
+# Minimal Thread Device: a router (the FTD default) could never sleep.
+CONFIG_OPENTHREAD_ENABLED=y
+CONFIG_OPENTHREAD_MTD=y
+CONFIG_OPENTHREAD_SRP_CLIENT=y
+CONFIG_OPENTHREAD_LOG_LEVEL_DYNAMIC=n
+CONFIG_OPENTHREAD_LOG_LEVEL_NOTE=y
+CONFIG_OPENTHREAD_CLI=n
+
+# LwIP: no IPv4, and OpenThread's own IPv6/ND
+CONFIG_LWIP_IPV6_AUTOCONFIG=n
+CONFIG_LWIP_IPV6_NUM_ADDRESSES=8
+CONFIG_LWIP_MULTICAST_PING=y
+CONFIG_LWIP_ND6=n
+CONFIG_LWIP_IPV4=n
+CONFIG_DISABLE_IPV4=y
+CONFIG_USE_MINIMAL_MDNS=n
+
+# Dual OTA slots
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_FILENAME="partitions.csv"
+CONFIG_PARTITION_TABLE_OFFSET=0xC000
+
+CONFIG_MBEDTLS_HKDF_C=y
+CONFIG_MBEDTLS_SSL_PROTO_DTLS=y
+
+CONFIG_ESP_MATTER_MAX_DYNAMIC_ENDPOINT_COUNT=4
+
+# Matter OTA. New firmware must be confirmed by app_main.cpp or it is rolled back.
+CONFIG_ENABLE_OTA_REQUESTOR=y
+CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y
+
+CONFIG_CHIP_PROJECT_CONFIG="main/CHIPProjectConfig.h"
+
+# OTA images are matched on vendor + product ID, so this must be unique among the
+# devices in the home that use the test vendor ID (0xFFF1).
+CONFIG_DEVICE_PRODUCT_ID=0x8005
+# Managed by tools/version.py; do not edit by hand.
+CONFIG_DEVICE_SOFTWARE_VERSION_NUMBER=2
+
+# Automatic light sleep
+CONFIG_BT_LE_SLEEP_ENABLE=y
+CONFIG_BT_LE_LP_CLK_SRC_MAIN_XTAL=y
+CONFIG_RTC_CLK_SRC_EXT_CRYS=n
+CONFIG_PM_ENABLE=y
+CONFIG_PM_DFS_INIT_AUTO=y
+# PM_POWER_DOWN_PERIPHERAL_IN_LIGHT_SLEEP stays off: it disables GPIO wakeup, which
+# the factory reset button needs.
+CONFIG_ESP_SLEEP_POWER_DOWN_FLASH=y
+CONFIG_FREERTOS_HZ=1000
+CONFIG_FREERTOS_USE_TICKLESS_IDLE=y
+CONFIG_IEEE802154_SLEEP_ENABLE=y
+
+# ICD (Intermittently Connected Device), Short Idle Time
+CONFIG_ENABLE_ICD_SERVER=y
+CONFIG_ICD_FAST_POLL_INTERVAL_MS=500
+CONFIG_ICD_IDLE_MODE_INTERVAL_SEC=60
+CONFIG_ICD_ACTIVE_MODE_INTERVAL_MS=1000
+CONFIG_ICD_ACTIVE_MODE_THRESHOLD_MS=1000
+
+# Waking from a long idle interval can run many due timers at once, so allow more
+# time than the defaults before calling it a lockup.
+CONFIG_ESP_TASK_WDT_TIMEOUT_S=20
+CONFIG_ESP_INT_WDT_TIMEOUT_MS=1500

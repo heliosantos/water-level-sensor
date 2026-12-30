@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800">
+<title>Water level sensor circuit</title>
+<style>svg{font-family:sans-serif;font-size:14px}polyline,line{fill:none;stroke:#222;stroke-width:1.8}text{fill:#222}
+.bg{fill:#fff}.h{font-size:20px;font-weight:bold}.b{font-weight:bold}.n{font-size:12px;fill:#444}.dot{fill:#222}
+.board{fill:#eef2f6;stroke:#222;stroke-width:2}.part{fill:#fff;stroke:#222;stroke-width:1.8}.prop{fill:#fff;stroke:#222;stroke-width:1.8;stroke-dasharray:4 2}
+.pc{stroke-width:3}.water{fill:#cfe6f7}.probe{fill:#777;stroke:#222}</style>
+<rect x="0" y="0" width="1000" height="800" class="bg"/>
+<text x="30" y="38" text-anchor="start" class="h">Water level sensor: circuit</text>
+<text x="30" y="60" text-anchor="start" class="n">Schematic only: in the real tank the probe cables enter from the top.</text>
+<rect x="761" y="418" width="218" height="282" class="water"/>
+<polyline points="760,90 760,701 980,701 980,90"/>
+<text x="870" y="84" text-anchor="middle" class="">Tank (plastic)</text>
+<rect x="320" y="90" width="160" height="610" class="board"/>
+<text x="400" y="82" text-anchor="middle" class="b">ESP32-H2 SuperMini</text>
+<text x="400" y="612" text-anchor="middle" class="n">BOOT button: GPIO 9</text>
+<text x="400" y="628" text-anchor="middle" class="n">(on board)</text>
+<text x="472" y="134" text-anchor="end" class="">GPIO 10</text>
+<polyline points="480,130 806,130"/>
+<circle cx="550" cy="130" r="3.5" class="dot"/>
+<polyline points="550,130 550,140"/>
+<rect x="543" y="140" width="14" height="24" class="part"/>
+<polyline points="550,164 550,171"/>
+<polyline points="540,171 560,171"/>
+<polyline points="544,175 556,175"/>
+<polyline points="548,179 552,179"/>
+<text x="564" y="157" text-anchor="start" class="n">470 kΩ</text>
+<circle cx="810" cy="130" r="5" class="probe"/>
+<text x="822" y="135" text-anchor="start" class="">Level 8</text>
+<text x="472" y="198" text-anchor="end" class="">GPIO 12</text>
+<polyline points="480,194 806,194"/>
+<circle cx="550" cy="194" r="3.5" class="dot"/>
+<polyline points="550,194 550,204"/>
+<rect x="543" y="204" width="14" height="24" class="part"/>
+<polyline points="550,228 550,235"/>
+<polyline points="540,235 560,235"/>
+<polyline points="544,239 556,239"/>
+<polyline points="548,243 552,243"/>
+<text x="564" y="221" text-anchor="start" class="n">470 kΩ</text>
+<circle cx="810" cy="194" r="5" class="probe"/>
+<text x="822" y="199" text-anchor="start" class="">Level 7</text>
+<text x="472" y="262" text-anchor="end" class="">GPIO 14</text>
+<polyline points="480,258 806,258"/>
+<circle cx="550" cy="258" r="3.5" class="dot"/>
+<polyline points="550,258 550,268"/>
+<rect x="543" y="268" width="14" height="24" class="part"/>
+<polyline points="550,292 550,299"/>
+<polyline points="540,299 560,299"/>
+<polyline points="544,303 556,303"/>
+<polyline points="548,307 552,307"/>
+<text x="564" y="285" text-anchor="start" class="n">470 kΩ</text>
+<circle cx="810" cy="258" r="5" class="probe"/>
+<text x="822" y="263" text-anchor="start" class="">Level 6</text>
+<text x="472" y="326" text-anchor="end" class="">GPIO 5</text>
+<polyline points="480,322 806,322"/>
+<circle cx="550" cy="322" r="3.5" class="dot"/>
+<polyline points="550,322 550,332"/>
+<rect x="543" y="332" width="14" height="24" class="part"/>
+<polyline points="550,356 550,363"/>
+<polyline points="540,363 560,363"/>
+<polyline points="544,367 556,367"/>
+<polyline points="548,371 552,371"/>
+<text x="564" y="349" text-anchor="start" class="n">470 kΩ</text>
+<circle cx="810" cy="322" r="5" class="probe"/>
+<text x="822" y="327" text-anchor="start" class="">Level 5</text>
+<text x="472" y="390" text-anchor="end" class="">GPIO 4</text>
+<polyline points="480,386 806,386"/>
+<circle cx="550" cy="386" r="3.5" class="dot"/>
+<polyline points="550,386 550,396"/>
+<rect x="543" y="396" width="14" height="24" class="part"/>
+<polyline points="550,420 550,427"/>
+<polyline points="540,427 560,427"/>
+<polyline points="544,431 556,431"/>
+<polyline points="548,435 552,435"/>
+<text x="564" y="413" text-anchor="start" class="n">470 kΩ</text>
+<circle cx="810" cy="386" r="5" class="probe"/>
+<text x="822" y="391" text-anchor="start" class="">Level 4</text>
+<text x="472" y="454" text-anchor="end" class="">GPIO 0</text>
+<polyline points="480,450 806,450"/>
+<circle cx="550" cy="450" r="3.5" class="dot"/>
+<polyline points="550,450 550,460"/>
+<rect x="543" y="460" width="14" height="24" class="part"/>
+<polyline points="550,484 550,491"/>
+<polyline points="540,491 560,491"/>
+<polyline points="544,495 556,495"/>
+<polyline points="548,499 552,499"/>
+<text x="564" y="477" text-anchor="start" class="n">470 kΩ</text>
+<circle cx="810" cy="450" r="5" class="probe"/>
+<text x="822" y="455" text-anchor="start" class="">Level 3</text>
+<text x="472" y="518" text-anchor="end" class="">GPIO 23</text>
+<polyline points="480,514 806,514"/>
+<circle cx="550" cy="514" r="3.5" class="dot"/>
+<polyline points="550,514 550,524"/>
+<rect x="543" y="524" width="14" height="24" class="part"/>
+<polyline points="550,548 550,555"/>
+<polyline points="540,555 560,555"/>
+<polyline points="544,559 556,559"/>
+<polyline points="548,563 552,563"/>
+<text x="564" y="541" text-anchor="start" class="n">470 kΩ</text>
+<circle cx="810" cy="514" r="5" class="probe"/>
+<text x="822" y="519" text-anchor="start" class="">Level 2</text>
+<text x="472" y="582" text-anchor="end" class="">GPIO 24</text>
+<polyline points="480,578 806,578"/>
+<circle cx="550" cy="578" r="3.5" class="dot"/>
+<polyline points="550,578 550,588"/>
+<rect x="543" y="588" width="14" height="24" class="part"/>
+<polyline points="550,612 550,619"/>
+<polyline points="540,619 560,619"/>
+<polyline points="544,623 556,623"/>
+<polyline points="548,627 552,627"/>
+<text x="564" y="605" text-anchor="start" class="n">470 kΩ</text>
+<circle cx="810" cy="578" r="5" class="probe"/>
+<text x="822" y="583" text-anchor="start" class="">Level 1</text>
+<text x="472" y="664" text-anchor="end" class="">GPIO 11</text>
+<text x="490" y="653" text-anchor="start" class="n">Drive</text>
+<polyline points="480,660 620,660"/>
+<rect x="620" y="653" width="50" height="14" class="part"/>
+<polyline points="670,660 904,660"/>
+<text x="645" y="648" text-anchor="middle" class="n">1 kΩ</text>
+<rect x="900" y="125" width="8" height="545" class="probe"/>
+<text x="916" y="300" text-anchor="start" class="n">Common</text>
+<text x="916" y="315" text-anchor="start" class="n">probe</text>
+<polyline points="80,240 80,150 320,150"/>
+<text x="328" y="154" text-anchor="start" class="">+ pad</text>
+<polyline points="80,260 80,430 320,430"/>
+<text x="328" y="434" text-anchor="start" class="">- pad (GND)</text>
+<polyline points="62,240 98,240"/>
+<line x1="70" y1="260" x2="90" y2="260" stroke-width="5"/>
+<text x="104" y="238" text-anchor="start" class="">+</text>
+<text x="30" y="205" text-anchor="start" class="n">Li-ion</text>
+<text x="30" y="220" text-anchor="start" class="n">cell</text>
+<circle cx="180" cy="150" r="3.5" class="dot"/>
+<polyline points="180,150 180,190"/>
+<rect x="173" y="190" width="14" height="50" class="part"/>
+<polyline points="180,240 180,330"/>
+<rect x="173" y="330" width="14" height="50" class="part"/>
+<polyline points="180,380 180,430"/>
+<circle cx="180" cy="430" r="3.5" class="dot"/>
+<text x="166" y="219" text-anchor="end" class="n">1 MΩ</text>
+<text x="166" y="359" text-anchor="end" class="n">1 MΩ</text>
+<circle cx="180" cy="290" r="3.5" class="dot"/>
+<polyline points="180,290 320,290"/>
+<text x="328" y="294" text-anchor="start" class="">GPIO 1</text>
+<text x="196" y="282" text-anchor="start" class="n">Battery ADC</text>
+<circle cx="260" cy="290" r="3.5" class="dot"/>
+<polyline points="260,290 260,350"/>
+<line x1="246" y1="350" x2="274" y2="350" class="pc"/>
+<line x1="246" y1="358" x2="274" y2="358" class="pc"/>
+<polyline points="260,358 260,430"/>
+<circle cx="260" cy="430" r="3.5" class="dot"/>
+<text x="278" y="372" text-anchor="start" class="n">100 nF</text>
+<polyline points="220,430 220,446"/>
+<circle cx="220" cy="430" r="3.5" class="dot"/>
+<polyline points="210,446 230,446"/>
+<polyline points="214,450 226,450"/>
+<polyline points="218,454 222,454"/>
+<text x="30" y="500" text-anchor="start" class="n">Cell on the board's + and - pads.</text>
+<text x="30" y="516" text-anchor="start" class="n">Divider from battery positive, not 3V3.</text>
+<text x="30" y="532" text-anchor="start" class="n">On-board charger still to be confirmed.</text>
+<text x="30" y="740" text-anchor="start" class="n">470 kΩ is the current pulldown value; final value TBC (S8). All pulldown grounds connect to the board GND.</text>
+<text x="30" y="760" text-anchor="start" class="n">Only the drive line has a series resistor (S7). ESD protection is proposed, but not drawn: no part chosen yet.</text>
+</svg>

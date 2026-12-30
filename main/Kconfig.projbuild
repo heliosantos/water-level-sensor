@@ -1,0 +1,22 @@
+menu "Water Level Configuration"
+
+    config WATER_SIMULATE_LEVEL
+        bool "Simulate the water level"
+        default n
+        help
+            Ignore the probes and step the level up and down by one on every
+            sampling period. For testing without a tank. Enabled by
+            tools/build.sh --simulate.
+
+    config WATER_DRIVE_GPIO
+        int "Drive GPIO (common probe)"
+        default 11
+
+    config WATER_BATTERY_ADC_GPIO
+        int "Battery divider ADC GPIO"
+        default 1
+        help
+            Must be an ADC1 pin (GPIO1-5 on ESP32-H2). GPIO2 and 3 are
+            strapping pins.
+
+endmenu
